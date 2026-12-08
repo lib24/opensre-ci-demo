@@ -28,7 +28,7 @@ def apply_coupon(subtotal: float, coupon_code: str | None) -> float:
         raise ValueError(f"Unsupported coupon code: {coupon_code}")
 
     discount = subtotal * COUPON_RATES[code]
-    return round(subtotal + discount, 2)
+    return round(subtotal - discount, 2)
 
 
 def calculate_order_total(
